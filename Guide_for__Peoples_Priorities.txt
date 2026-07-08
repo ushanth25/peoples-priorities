@@ -1,0 +1,99 @@
+Guide  for  " People ' s  Priorities " Track:  Code  
+for  Com m unities  Hackathon
+This document provides a comprehensive breakdown of the People's Priorities track for 
+the "Build with AI: Code for Communities" hackathon. It includes rules, technical 
+requirements, "Do's and Don'ts," and winning strategies based on the oﬃcial event criteria.
+1. Track Overview: People's Priorities
+The Problem: Members of Parliament (MPs) receive thousands of development requests 
+(letters, social media, meetings) but lack an objective way to consolidate this feedback, 
+identify hotspots, and rank projects against real demand and existing data.
+The Challenge: Build a multilingual AI platform where citizens can submit suggestions 
+(voice, text, photos). The system must:
+1.Analyze submissions to surface recurring themes.
+2.Map demand hotspots.
+3.Combine feedback with demographic and infrastructure data.
+4.Recommend and rank high-priority development works for the MP.
+2. Mandatory Rules & Submission Requirements
+•Deadline: July 8, 2026.
+•Core Tech: Must utilize Google Cloud technologies.
+•Submission Package:
+1.Source Code: Public/access-granted GitHub repo.
+2.Demo Video: 3‒5 minutes showing the end-to-end ﬂow.
+3.Pitch Deck: 10‒12 slides (Problem, Solution, Tech Approach, Impact, Scalability).
+4.Deployed Prototype Link: A live URL where the judges can test the app.
+3. What to Use (Technical Recommendations)
+To maximize your score, use these speciﬁc Google Cloud tools:
+Category Recommended Tool Purpose
+
+--- PAGE ---
+
+4. The "Do's and Don'ts"
+Do:
+•Focus on Inclusivity: Ensure a farmer or a person with low literacy can use it 
+(Voice/SMS/WhatsApp integration).
+•Use Real Data: Try to integrate public datasets from data.gov.in (Census, NFHS) to show 
+"demand vs. reality."
+•Make it "Actionable": The dashboard should not just show data; it should give a 
+"Ranked List" of what the MP should do ﬁrst.
+•End-to-End Flow: Ensure the judge can see the journey from a citizen's voice note to an 
+MP's prioritized report.
+Don't:
+•Don't ignore Google Cloud: If you build a great app but don't use Gemini or Firebase, 
+you will likely be disqualiﬁed or lose signiﬁcant points.
+AI Engine Gemini API / Vertex AIAnalyzing text/voice input, 
+identifying themes, and 
+ranking priorities.
+Input Channels Speech-to-Text APIAllowing citizens to submit 
+suggestions via voice 
+(especially in Indic languages).
+Multilingual Translation APITranslating diverse local 
+language inputs into a uniﬁed 
+dashboard for the MP.
+Mapping Google Maps PlatformVisualizing "hotspots" where 
+many citizens are requesting 
+the same thing (e.g., a new 
+bridge).
+Data Analysis BigQueryComparing citizen requests 
+against public datasets 
+(census, infrastructure gaps).
+Backend Firebase / Cloud RunHosting the app, managing 
+user authentication, and real-
+time data storage.
+
+--- PAGE ---
+
+•Don't make it too complex: An MP's oﬃce needs clarity. Avoid cluttered dashboards; 
+use simple visualizations.
+•Don't forget the "Why": Don't just build a "feedback form." Build a "decision-making 
+tool."
+5. Winning Strategies (Based on Evaluation Parameters)
+Strategy 1: Focus on "Deployability" (25% Weight)
+Judges want to see if this can be piloted in a real constituency next week.
+•Tip: Design your UI for the "Member of Parliament's Oﬃce" (the admin) and the 
+"Citizen" (the user). Show how a local oﬃcial would actually click "Approve" or 
+"Investigate" on a request.
+Strategy 2: The "AI-First" Approach (25% Weight)
+The AI shouldn't just be a chatbot.
+•Tip: Use AI to cluster 1,000 separate messages into 5 main themes (e.g., "Water Scarcity 
+in Ward 4"). Use Gemini to generate a "Summary Report" for the MP automatically.
+Strategy 3: Inclusivity is a "Secret Weapon" (15% Weight)
+Most teams focus on fancy web apps. You can stand out by focusing on accessibility.
+•Tip: Mention support for Indic languages. Show how a voice note in Hindi or Tamil is 
+transcribed and analyzed.
+Strategy 4: The Pitch Deck Story
+•Tip: Your deck should tell a story. Start with a real scenario: "Meet Ramesh, a farmer 
+who needs a road. He sends a voice note. The MP sees this request alongside 50 others 
+and realizes it's a high-priority hotspot."
+6. Suggested Feature List for "People's Priorities"
+1.Citizen Portal: Simple mobile-friendly web app or WhatsApp-style interface for 
+text/voice/photo submissions.
+2.AI Analyzer: Uses Gemini to categorize requests (Education, Health, Infrastructure) and 
+detect sentiment/urgency.
+
+--- PAGE ---
+
+3.MP Dashboard: A Google Map showing clusters of requests and a "Priority Score" for 
+each project based on demand and existing infrastructure gaps.
+4.Automated Reporting: A button to "Generate PDF Report" for the MP's weekly 
+planning meeting.
+Good luck! You have until July 8th to make an impact.
