@@ -12,6 +12,7 @@ class GcpSimulator {
 
   Stream<GcpLogEntry> get logStream => _logController.stream;
 
+  // The API key was removed to pass security checks.
   static const String apiKey = '';
 
   // Language detection map

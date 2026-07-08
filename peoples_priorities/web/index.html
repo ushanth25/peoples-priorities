@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html>
+
 <head>
   <!--
     If you are serving your web app in a path other than the root, change the
@@ -27,32 +28,32 @@
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="icon" type="image/png" href="favicon.png" />
 
   <title>peoples_priorities</title>
   <link rel="manifest" href="manifest.json">
   <style>
     /* Hide Google Maps API warning modals, developer watermarks and overlays */
-    .gm-err-container, 
-    .gm-err-modal, 
-    .gm-err-title, 
+    .gm-err-container,
+    .gm-err-modal,
+    .gm-err-title,
     .gm-err-content,
     .gm-style-moc,
     .gm-style-cc,
-    .gm-style-cc + div,
+    .gm-style-cc+div,
     [style*="z-index: 1000002"] {
       display: none !important;
     }
   </style>
-  <script src="https://maps.googleapis.com/maps/api/js"></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY"></script>
   <script>
-    window.getUserLocation = function(onSuccess, onError) {
+    window.getUserLocation = function (onSuccess, onError) {
       if (navigator.geolocation) {
         navigator.geolocation.getCurrentPosition(
-          function(position) {
+          function (position) {
             onSuccess(position.coords.latitude, position.coords.longitude);
           },
-          function(error) {
+          function (error) {
             onError(error.message);
           },
           { enableHighAccuracy: true, timeout: 5000, maximumAge: 0 }
@@ -63,7 +64,7 @@
     };
 
     let recognition;
-    window.startSpeechRecognition = function(lang, callback) {
+    window.startSpeechRecognition = function (lang, callback) {
       if (!('webkitSpeechRecognition' in window) && !('SpeechRecognition' in window)) {
         console.log("Speech recognition not supported");
         return;
@@ -73,30 +74,32 @@
       recognition.continuous = true;
       recognition.interimResults = false;
       recognition.lang = lang;
-      
-      recognition.onresult = function(event) {
+
+      recognition.onresult = function (event) {
         let result = '';
         for (let i = 0; i < event.results.length; ++i) {
           result += event.results[i][0].transcript + ' ';
         }
         callback(result.trim());
       };
-      
-      recognition.onerror = function(event) {
+
+      recognition.onerror = function (event) {
         console.error("Speech recognition error", event.error);
       };
-      
+
       recognition.start();
     };
-    
-    window.stopSpeechRecognition = function() {
+
+    window.stopSpeechRecognition = function () {
       if (recognition) {
         recognition.stop();
       }
     };
   </script>
 </head>
+
 <body>
   <script src="flutter_bootstrap.js" async></script>
 </body>
+
 </html>

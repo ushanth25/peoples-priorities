@@ -1,0 +1,13 @@
+# Set default behavior to automatically handle line endings.
+# This will normalize all text files to use LF (Unix-style) line endings in the repository.
+* text=auto eol=lf
+
+# Explicitly declare text files to always use LF.
+*.dart text
+*.yaml text
+*.md text
+*.json text
+*.html text
+*.js text
+*.txt text
+*.gitignore text
